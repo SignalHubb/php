@@ -5,3 +5,4 @@
 /coverage/
 /.phpstan-result-cache
 index.php
+.phplint.cache

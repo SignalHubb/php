@@ -1,0 +1,8 @@
+.git
+vendor
+composer.lock
+.phpunit.cache
+.php-cs-fixer.cache
+.phpstan-result-cache
+.phplint.cache
+coverage

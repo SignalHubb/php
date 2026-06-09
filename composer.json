@@ -1,0 +1,51 @@
+{
+    "name": "signalhub/php-sdk",
+    "description": "PHP SDK for sending messages to SignalHub.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "signalhub",
+        "notifications",
+        "alerts",
+        "webhook",
+        "sdk"
+    ],
+    "homepage": "https://signalhub.pro",
+    "support": {
+        "issues": "https://github.com/signalhub/php-sdk/issues",
+        "source": "https://github.com/signalhub/php-sdk"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "SignalHub\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SignalHub\\Tests\\": "tests/"
+        }
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.64",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^10.5 || ^11.0 || ^12.0",
+        "overtrue/phplint": "^9.6"
+    },
+    "scripts": {
+        "lint": "phplint",
+        "cs:fix": "php-cs-fixer fix --allow-risky=yes",
+        "cs:check": "php-cs-fixer fix --dry-run --diff --verbose",
+        "phpstan": "phpstan analyse --configuration=phpstan.neon",
+        "test": "phpunit --configuration=phpunit.xml.dist",
+        "all": [
+            "@lint",
+            "@cs:check",
+            "@phpstan",
+            "@test"
+        ]
+    }
+}
